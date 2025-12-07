@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { maskify } from "../src/examples/maskify";
+import { maskify } from "../src/maskify";
 
 describe("maskify", () => {
   it("masks all but the last 4 digits by default", () => {

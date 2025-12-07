@@ -1,1 +1,2 @@
-export { maskify } from "./examples/maskify";
+export { isPangram } from "./isPangram";
+export { maskify } from "./maskify";

@@ -14,7 +14,7 @@ Typescript stack with strict linting, formatting and testing ready to go.
 
 ## Structure
 
-- `src/` - sources, entry `src/index.ts`, implementation `src/maskify.ts`, demo `src/examples/demo.ts`.
+- `src/` - sources, entry `src/index.ts`, implementations `src/maskify.ts`, `src/isPangram.ts`, demo `src/examples/demo.ts`.
 - `tests/` - unit tests with Vitest.
 - `dist/` - build artifacts (after `pnpm build`).
 

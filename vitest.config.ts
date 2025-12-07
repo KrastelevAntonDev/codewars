@@ -10,8 +10,8 @@ export default defineConfig({
       provider: "v8",
       reporter: ["text", "html", "lcov"],
       reportsDirectory: "coverage",
-      include: ["src/examples/**"],
-      exclude: ["src/index.ts"],
+      include: ["**/src/maskify.ts", "**/src/isPangram.ts"],
+      exclude: ["src/index.ts", "src/examples/**"],
       thresholds: {
         statements: 95,
         branches: 90,
